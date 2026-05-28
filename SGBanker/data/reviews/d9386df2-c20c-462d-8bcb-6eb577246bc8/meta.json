@@ -1,0 +1,20 @@
+{
+  "id": "d9386df2-c20c-462d-8bcb-6eb577246bc8",
+  "title": "sg",
+  "columns_config": [
+    {
+      "index": 0,
+      "name": "nbi",
+      "prompt": "nbi",
+      "format": "number"
+    }
+  ],
+  "document_ids": [
+    "e8d1ded9-5421-43de-bc2e-3b49758c6917",
+    "02f9e563-d42b-4441-aa83-86788b41ec22",
+    "c21ad911-760f-48ce-a612-06c96f292416"
+  ],
+  "workflow_id": null,
+  "created_at": "2026-05-25T16:06:48.518521+00:00",
+  "updated_at": "2026-05-25T16:07:22.473273+00:00"
+}

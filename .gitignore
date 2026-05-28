@@ -6,6 +6,7 @@ build
 .open-next
 
 .env
+.venv
 .env.*
 !.env.example
 !.env.local.example
